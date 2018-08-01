@@ -10,7 +10,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;   \<source file='<image file path>'/>\
 &nbsp;&nbsp;&nbsp;&nbsp;   \<target dev='vdb'/>\
 \</disk>\
-`virsh attach-disk --config vmname <path to xml file>
+`virsh attach-disk --config vmname <path to xml file>`
 
 `virsh attach-disk --domain vmname <image file path> --target vdb --persistent --config --live`
 #### Partition Disk:
