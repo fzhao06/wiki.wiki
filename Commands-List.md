@@ -1,6 +1,9 @@
 #### Files Manip.
 `ln -s <source> <dest>` creates soft link\
 `tar -xzvf <source>` untars tar.gz file
+#### Machine Settings
+`sysctl kernel.hostname=<hostname>` set hostname \
+`sysctl net.ipv4.conf.all.forwarding=1` enable vm internet access
 #### Processes
 `ps aux | grep <search term>` lists processes with search term in description
 #### Memory
