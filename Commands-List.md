@@ -10,4 +10,6 @@
 `free -m` lists RAM usage (last column is available free RAM)\
 `fdisk -l` lists disks on machine
 #### Virtual Machines
-`virt-clone --original <source vm> --name <new vm name> --auto-clone` copies shutdown vm
+`virt-clone --original <source vm> --name <new vm name> --auto-clone` copies shutdown vm\
+`virsh start/reboot/destroy/undefine <vmname>` starts/reboots/stops/delete vm\
+`virsh domifaddr <vmname>` get ip address
