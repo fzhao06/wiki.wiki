@@ -6,3 +6,5 @@
 #### Memory
 `free -m` lists RAM usage (last column is available free RAM)\
 `fdisk -l` lists disks on machine
+#### Virtual Machines
+`virt-clone --original <source vm> --name <new vm name> --auto-clone` copies shutdown vm
