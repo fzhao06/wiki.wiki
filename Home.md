@@ -2,3 +2,5 @@
 ## Topics
 ### Virtual Machines
   - [Create and attach new disk](https://github.com/fzhao06/wiki/wiki/Create-and-attach-vm-disk)
+### MySql
+  - [Create users/change password]
