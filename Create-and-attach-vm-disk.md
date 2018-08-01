@@ -1,8 +1,8 @@
-Create disk: 
+### Create disk: 
 'qemu-img create -f qcow2 <dest file path> 10G -o preallocation=full'
-Attach Disk:
+### Attach Disk:
 'virsh attach-disk --domain vmname <image file path> --target vdb --persistent --config --live'
-Partition Disk:
+### Partition Disk:
 'fdisk /dev/vdb'
 Type n, p, enter (partition number), enter enter, p, w
 Format Disk:
