@@ -6,4 +6,6 @@
 `fdisk /dev/vdb`\
 Type n, p, enter (partition number), enter enter, p, w
 #### Format Disk:
-`mkfs.ext4 /dev/vdb1`
+`mkfs.ext4 /dev/vdb1`\
+or maybe \
+`mke2fs -j /dev/vdb1`
