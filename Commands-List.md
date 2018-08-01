@@ -4,5 +4,5 @@
 #### Processes
 `ps aux | grep <search term>` lists processes with search term in description
 #### Memory
-`free -m` lists RAM usage\
+`free -m` lists RAM usage (last column is available free RAM)\
 `fdisk -l` lists disks on machine
