@@ -9,3 +9,5 @@ Type n, p, enter (partition number), enter enter, p, w
 `mkfs.ext4 /dev/vdb1`\
 or maybe \
 `mke2fs -j /dev/vdb1`
+#### Remove disk:
+`virsh detach-disk --domain vmname <image file path> --persistent --config --live`
