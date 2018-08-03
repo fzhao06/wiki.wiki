@@ -1,4 +1,5 @@
 #### Files Manip.
+`find <search directory> -name "<search term>` finds file \
 `ln -s <source> <dest>` creates soft link\
 `tar -xzvf <source>` untars tar.gz file
 #### Machine Settings
