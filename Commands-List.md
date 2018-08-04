@@ -16,3 +16,13 @@
 `virt-clone --original <source vm> --name <new vm name> --auto-clone` copies shutdown vm\
 `virsh start/reboot/destroy/undefine <vmname>` starts/reboots/stops/delete vm\
 `virsh domifaddr <vmname>` get ip address
+#### Shortcuts
+##### Command line
+`Ctrl k` delete to end of line\
+`Ctrl u` delete to start of line\
+`Ctrl w` delete to start of word \
+`Alt d` delete to end of word\
+'Alt f' move forward one word\
+`Alt b` move backward one word
+##### Vim
+`xmodmap -e 'clear Lock' -e 'keycode 0x42 = Escape` sets caps to escape key, run from command line
