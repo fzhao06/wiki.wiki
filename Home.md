@@ -8,4 +8,4 @@
 ### MySql
   - [Create users/change password](https://github.com/fzhao06/wiki/wiki/Create-users-change-password)
 ### C/C++
-  - [Print time](
+  - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
