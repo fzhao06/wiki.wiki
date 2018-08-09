@@ -2,7 +2,8 @@
 `find <search directory> -name "<search term>` finds file \
 `ln -s <source> <dest>` creates soft link\
 `tar -xzvf <source>` untars tar.gz file \
-`grep -rnw '/path/to/somewhere/' -e 'pattern'` finds files with pattern
+`grep -rnw '/path/to/somewhere/' -e 'pattern'` finds files with pattern \
+`egrep -ir --include=*.{php,html,js} "(<pattern>)" <file path>` finds file with pattern
 #### Machine Settings
 `sysctl kernel.hostname=<hostname>` set hostname \
 `sysctl net.ipv4.conf.all.forwarding=1` enable vm internet access
