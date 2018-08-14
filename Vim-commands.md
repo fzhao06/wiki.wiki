@@ -5,6 +5,7 @@
 `.` repeats previous change \
 `@:` repeats command \ 
 `ci" (or ( <), di"` deletes and inserts everything between char \
+`di"vhp` removes parentheses/quotes/brackets \
 `cis, dis` deletes block \
 `zz, zt, zb` moves current line to middle, top, bottom \
 ##### Set keys
