@@ -6,5 +6,6 @@
 `@:` repeats command \ 
 `ci" (or ( <), di"` deletes and inserts everything between char \
 `cis, dis` deletes block \
+`zz, zt, zb` moves current line to middle, top, bottom \
 ##### Set keys
 `xmodmap -e 'clear Lock' -e 'keycode 0x42 = Escape` sets caps to escape key, run from command line
