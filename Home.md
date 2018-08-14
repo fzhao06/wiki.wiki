@@ -9,3 +9,5 @@
   - [Create users/change password](https://github.com/fzhao06/wiki/wiki/Create-users-change-password)
 ### C/C++
   - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
+### Vim
+  - [Vim commands](https://github.com/fzhao06/wiki/wiki/Vim-commands)
