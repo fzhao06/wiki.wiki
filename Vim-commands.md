@@ -4,6 +4,7 @@
 `;` repeats f, t, F, T \
 `.` repeats previous change \
 `@:` repeats command \ 
-`ci<char>` deletes and inserts everything between char \
+`ci" (or ( <), di"` deletes and inserts everything between char \
+`cis, dis` deletes block \
 ##### Set keys
 `xmodmap -e 'clear Lock' -e 'keycode 0x42 = Escape` sets caps to escape key, run from command line
