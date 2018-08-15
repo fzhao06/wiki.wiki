@@ -7,6 +7,7 @@
 #### Git
 `git checkout -b <new branch> <commit hash>` will create new branch to test older revision \
 `git checkout <commit hash>` will detach head to older revision \
+`git branch -d <branch to delete>` will delete branch, must be in different branch to delete \
 #### Machine Settings
 `sysctl kernel.hostname=<hostname>` set hostname \
 `sysctl net.ipv4.conf.all.forwarding=1` enable vm internet access
