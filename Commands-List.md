@@ -4,6 +4,9 @@
 `tar -xzvf <source>` untars tar.gz file \
 `grep -rnw '/path/to/somewhere/' -e 'pattern'` finds files with pattern \
 `egrep -ir --include=*.{php,html,js} "(<pattern>)" <file path>` finds file with pattern
+#### Git
+`git checkout -b <new branch> <commit hash>` will create new branch to test older revision \
+`git checkout <commit hash>` will detach head to older revision \
 #### Machine Settings
 `sysctl kernel.hostname=<hostname>` set hostname \
 `sysctl net.ipv4.conf.all.forwarding=1` enable vm internet access
