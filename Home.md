@@ -8,6 +8,7 @@
 ### MySql
   - [Create users/change password](https://github.com/fzhao06/wiki/wiki/Create-users-change-password)
 ### C/C++
+  - [Useful functions](https://github.com/fzhao06/wiki/wiki/Useful-Functions) \
   - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
 ### Vim
   - [Vim commands](https://github.com/fzhao06/wiki/wiki/Vim-commands)
