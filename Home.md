@@ -8,7 +8,7 @@
 ### MySql
   - [Create users/change password](https://github.com/fzhao06/wiki/wiki/Create-users-change-password)
 ### C/C++
-  - [C common functions functions](https://github.com/fzhao06/wiki/wiki/C-Common-Functions)
+  - [C common functions](https://github.com/fzhao06/wiki/wiki/C-Common-Functions)
   - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
 ### Python
   - [Python syntax](https://github.com/fzhao06/wiki/wiki/Python-Syntax)
