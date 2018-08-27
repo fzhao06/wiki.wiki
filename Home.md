@@ -10,5 +10,7 @@
 ### C/C++
   - [Useful functions](https://github.com/fzhao06/wiki/wiki/Useful-Functions)
   - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
+### Python
+  - [Python syntax](https://github.com/fzhao06/wiki/wiki/Python-Syntax)
 ### Vim
   - [Vim commands](https://github.com/fzhao06/wiki/wiki/Vim-commands)
