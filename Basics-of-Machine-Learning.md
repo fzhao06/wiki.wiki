@@ -1,0 +1,14 @@
+#### Overview
+Machine learning is basically creating a function to match training data and hoping that the function generalizes to future data after it is trained. Essentially it's a complicated function that can change parameters called weights and biases to optimize it.
+##### Weights and Biases
+The input data is often treated as m samples of data with n features (a feature is one class of input data). We also have a column vector of a bias and then weights. We create a m x (n + 1) matrix (1 for the bias since it is not weighted) and multiply by the bias/weights vector. This will produce actual output we can compare with real output.
+##### Adjusting Parameters
+Obviously the parameters are likely to be 'bad' the first time you put inputs into the model and produce erroneous outputs. There is are two ways to adjust them:
+###### Normal Function
+`θ = (Xt * X)^(-1) * Xt * y` \
+X is the m x (n + 1) matrix of inputs and y is the outputs. This will find the parameters for least cost, but the calculation of the inverse can be intensive for large data sets (like n > 10000). Advantages are no learning rate alpha or iterations are necessary
+###### Gradient Descent
+`θ = θ - alpha / m * sum((real - expected output) * input that is weighted by θ` \
+The idea of gradient descent is to create a cost function and find the (change in cost)/(change in parameter). This is done by calculating dcost/dreal_output and multiplying by the dreal_output/dparameter to get dcost/dparameter. If cost increases when parameter is increased, we want to decrease the parameter (and vice versa), so we subtract the derivative. We also scale the derivative with alpha so that we don't overshoot the minimum we want to reach. As the derivative approaches zero we adjust the parameters less and less until they are basically the same because the derivative is 0 (so we're at the minimum) \
+
+NOTE: In order to improve gradient descent we might need **feature scaling**. If some inputs are too large, gradient descent will oscillate and slow down. Also, we don't want larger features to be more heavily weighted by default.
