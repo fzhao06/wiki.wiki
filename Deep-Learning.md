@@ -1,17 +1,15 @@
-##### Overview
+#### Overview
 Deep learning is just a subset of machine learning focused on neural networks. Neural networks utilize neurons with weights and biases the weigh different inputs and use bias to determine how easy in general the neuron is to activate. An input layer passes inputs through hidden layers that finally pass to the output layer and produces results.
-###### Activation Function
+##### Activation Function
 The net value produced by weights and biases is activated by a function like simgoid or RELU. I think the reason we do that is so the whole neural network is not some massive linear function. If we just use weights and biases, we are basically passing linear functions to other linear functions, which ends up being a linear function. Linear functions can't model many problems, so we want to create a curved/non-linear function that can better fit data.\
-
-**Sigmoid:**\
+###### Sigmoid
 Sigmoid squishes net values into 0 to 1. Sigmoid is good for classification, as the derivatives are small if it's near 0 or 1 and large if undecided. However, this is also a fault as it's hard to adjust a neuron's parameters if their activated value is near these extremes, since gradient descent depends on the derivative of the activation function.\
-
-**ReLu:**\
+###### ReLu
 ReLu is max(x, 0), so anything below 0 is 0 and anything above is just a straight line. I'm not sure why it's so good (better than sig in general), maybe because it has more possible activation values and doesn't make adjusting parameters hard for large x values. However, cons are that activation can be really high or that if x < 0, the parameters of the neuron can't be tuned since the derivative is 0 (dead ReLU problem). The solution is usually leaky ReLu, which simply uses a line with a small slope instead of y = 0 that can slowly adjust parameters if x < 0.
-###### Forward Pass
+##### Forward Pass
 The inputs are passed through the network once to produce output. Each neuron in the network can represent a feature by weighing and biasing inputs from the previous layer. If a certain combination of input neurons are active, that can be reflected in the net value produced by the current neuron which can represent that combination as a "feature". As you go through the network neurons are abstracting and combining lower level features into higher level ones, like "whisker" and "mouth" turning into "animal mouth" combining with "cat eyes" to activate a neuron for "cat face" and so on (features are not as simple and human as these for networks). The real outputs are compared with the expected in the cost function.
-###### Back propagation
+##### Back propagation
 This is basically gradient descent because we're finding dcost/dparameter. We find dcost/doutput * doutput/dnet * dnet/doutput * doutput/dnet * dnet/dparameter and so on, depending on which neuron we're tuning. Output is usually from a function that activates the net value, like sigmoid. We can go back through the network and each layer to find dcost/dparameter, using calculations for previous layers to help. This means that we can pass through the network twice to determine how to change parameters, which is good apparently.
-###### Convolutional Network
+##### Convolutional Network
 I don't really understand this or the name. \
 You can have a channel for different type of input features like RGB. You have kernels/filters that are meant to capture some feature from inputs. This kernel passes over the input matrix and matrix multiplies with the target section it currently is over and maps the value to a convolved map. Basically the kernel is a way to grab the context of data around one piece of data and combines them together to show if there's some higher level feature. The map it produces is usually smaller than the input, since it has abstracted and combined lower level features into higher level ones. This goes on until you finally output your result. CNNs are great for images apparently.
