@@ -15,3 +15,5 @@
   - [Python common functions](https://github.com/fzhao06/wiki/wiki/Python-Common-Functions)
 ### Vim
   - [Vim commands](https://github.com/fzhao06/wiki/wiki/Vim-commands)
+### Machine Learning
+  - [Basics of ML](https://github.com/fzhao06/wiki/wiki/Basics-of-Machine-Learning)
