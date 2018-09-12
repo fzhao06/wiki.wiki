@@ -10,7 +10,7 @@ Obviously the parameters are likely to be 'bad' the first time you put inputs in
 X is the m x (n + 1) matrix of inputs and y is the outputs. This will find the parameters for least cost, but the calculation of the inverse can be intensive for large data sets (like n > 10000). Advantages are no learning rate alpha or iterations are necessary
 ###### Gradient Descent
 `θ = θ - alpha / m * sum((real - expected output) * input that is weighted by θ)` \
-General equation: `Parameters = Parameters - alpha / num_input_ex * sum(dcost_function * input)`\
+General equation: `Parameters = Parameters - alpha / num_input_ex * sum(dcost_function)`\
 The idea of gradient descent is to create a cost function and find the (change in cost)/(change in parameter). This is done by calculating dcost/dreal_output and multiplying by the dreal_output/dparameter to get dcost/dparameter. If cost increases when parameter is increased, we want to decrease the parameter (and vice versa), so we subtract the derivative. We also scale the derivative with alpha so that we don't overshoot the minimum we want to reach. As the derivative approaches zero we adjust the parameters less and less until they are basically the same because the derivative is 0 (so we're at the minimum) \
 
 Alpha is the **learning rate** that we must find out through experimenting. Too big will not telescope at the minimum, too small it'll be too slow. Generally if the cost goes up at all we want to decrease learning rate. Good values are 0.001, 0.01, 0.0001, etc.
