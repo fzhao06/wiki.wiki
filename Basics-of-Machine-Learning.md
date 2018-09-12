@@ -17,6 +17,6 @@ Alpha is the **learning rate** that we must find out through experimenting. Too 
 
 NOTE: In order to improve gradient descent we might need **feature scaling**. If some inputs are too large, gradient descent will oscillate and slow down. Also, we don't want larger features to be more heavily weighted by default. A good range is around -1 to 1 or (0 to 1). We can also use mean normalization and divide by the range or standard deviation.
 ###### Linear Regression
-This can produce a continuous range of outputs. Linear regression is represented as `h(x) = θ + θx`. Cost function is like `1/2 * sum(real - expected)^2`
+This can produce a continuous range of outputs. Linear regression is represented as `h(x) = θ + θx`. Cost function is like `1/2 * sum((real - expected)^2)`
 ###### Logistic Regression
 This is for discrete values of outputs (classification). Logistic regression is represented as `h(x) = sigmoid(θ + θx)`. More complicated models can be represented by higher order polynomials. Cost function can't be the same as linear, since the sigmoid causes the it to have many minimums (can't tune parameters). Cost function is `-log(h(x))` for y = 1 and `-log(1 - h(x))` for y = 0.
