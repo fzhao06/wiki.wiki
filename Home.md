@@ -7,6 +7,7 @@
   - [In progress Set up new machine for vm](https://github.com/fzhao06/wiki/wiki/Set-up-new-machine-for-vm)
 ### MySql
   - [Create users/change password](https://github.com/fzhao06/wiki/wiki/Create-users-change-password)
+  - [Create tables](https://github.com/fzhao06/wiki/wiki/MySql-Create-tables)
 ### C/C++
   - [C common functions](https://github.com/fzhao06/wiki/wiki/C-Common-Functions)
   - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
