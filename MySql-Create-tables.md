@@ -4,3 +4,4 @@
 `CREATE TABLE employees (id INT NOT NULL PRIMARY KEY AUTO_INCREMENT, lastname VARCHAR(20), firstname VARCHAR(20), phone VARCHAR(20),  dateofbirth DATE)` create attributes \
 `INSERT INTO employees (id, lastname, firstname, phone, dateofbirth) VALUES (NULL, 'Smith', 'John', '(555)555-5555', '1980-01-31');` insert into table\
 `SELECT * FROM tbl_name` display table\
+`ALTER TABLE test MODIFY COLUMN locationExpect VARCHAR(120);` modify columns\
