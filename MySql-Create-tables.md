@@ -5,4 +5,4 @@
 `INSERT INTO employees (id, lastname, firstname, phone, dateofbirth) VALUES (NULL, 'Smith', 'John', '(555)555-5555', '1980-01-31');` insert into table\
 `SELECT * FROM tbl_name` display table\
 `ALTER TABLE test MODIFY COLUMN locationExpect VARCHAR(120);` modify columns\
-`ALTER TABLE tableName RENAME COLUMN "oldcolname" TO "newcolname" datatype(length);` change column name\
+`ALTER TABLE tableName CHANGE COLUMN oldcolname newcolname datatype(length);` change column name\
