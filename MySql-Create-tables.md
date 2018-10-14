@@ -6,5 +6,5 @@
 `SELECT * FROM tbl_name` display table\
 `ALTER TABLE test MODIFY COLUMN locationExpect VARCHAR(120);` modify columns\
 `ALTER TABLE tableName CHANGE COLUMN oldcolname newcolname datatype(length);` change column name\
-`ADD [COLUMN] column_name_1 column_1_definition [FIRST|AFTER existing_column]` add column\
+`ALTER TABLE tableName ADD [COLUMN] column_name_1 column_1_definition [FIRST|AFTER existing_column]` add column\
 `ALTER TABLE tablename MODIFY columnname INTEGER;` change column type\
