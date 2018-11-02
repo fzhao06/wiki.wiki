@@ -2,7 +2,7 @@
 ###### Syntax
 `class A : B {};`\
 `int* a = &b`\
-'type &param` pass by reference\
+`type &param` pass by reference\
 
 ###### Variables/Memory
 ###### Templates
