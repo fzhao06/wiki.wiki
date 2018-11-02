@@ -3,7 +3,7 @@ Interface/superclass types will only call functions declared in those interfaces
 Interface is inherited\
 Call `super()` or `super.funct()` for superclass functions\
 ##### Syntax
-`public class A extends B implements C, D, E {}`
+`public class A extends B implements C, D, E {}`\
 `String [] args`
 ##### Variables/Memory
 All objects exist on the heap, stack either has primitive values or object references\
