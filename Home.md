@@ -12,6 +12,8 @@
   - [C Basics](https://github.com/fzhao06/wiki/wiki/C-Basics)
   - [C common functions](https://github.com/fzhao06/wiki/wiki/C-Common-Functions)
   - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
+### Java
+  - [Java Basics](https://github.com/fzhao06/wiki/wiki/Java-Basics)
 ### Python
   - [Python syntax](https://github.com/fzhao06/wiki/wiki/Python-Syntax)
   - [Python common functions](https://github.com/fzhao06/wiki/wiki/Python-Common-Functions)
