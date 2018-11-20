@@ -3,6 +3,7 @@ The collections can be constructed as collection(cc) to transform one collection
 ###### List
 `l = []` empty list\
 `l = l[a:b:c]` a is start index (inclusive), b is end (exclusive), c is indices to skip for each iteration\
+\
 `l.sort()` to sort list\
 `append()` adds element\
 `extends()` add list\
