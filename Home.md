@@ -9,6 +9,7 @@
   - [Create users/change password](https://github.com/fzhao06/wiki/wiki/Create-users-change-password)
   - [Create/edit tables](https://github.com/fzhao06/wiki/wiki/MySql-Create-tables)
 ### C/C++
+  - [C Basics](https://github.com/fzhao06/wiki/wiki/C-Basics)
   - [C common functions](https://github.com/fzhao06/wiki/wiki/C-Common-Functions)
   - [Print time](https://github.com/fzhao06/wiki/wiki/Print-Time)  
 ### Python
