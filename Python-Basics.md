@@ -3,6 +3,17 @@ The collections can be constructed as collection(cc) to transform one collection
 ###### List
 `l = []` empty list\
 `l = l[a:b:c]` a is start index (inclusive), b is end (exclusive), c is indices to skip for each iteration\
+`l.sort()` to sort list\
+`append()` adds element\
+`extends()` add list\
+`insert(index, element)` insert element at index\
+`count(element)` return count of element\
+`pop(index)` removes element at that index\
+`remove(element)` remove element\
+`index(element)` returns smallest index of element\
+`reverse()` reverse list\
+`copy()` return copy\
+`clear()` reset\
 ###### Dictionary
 Dictionary is unordered key, value (O(1) query, O(n) store worst case)\
 `l = {}` empty dictionary (use `{'blah':'foo'}, 1: 2`) \
