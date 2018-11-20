@@ -1,5 +1,5 @@
 ##### Data Structures
-The collections can be constructed as collection(cc) to transform one collection into another
+The collections can be constructed as collection(cc) to transform one collection into another\
 ###### List
 `l = []` empty list\
 `l = l[a:b:c]` a is start index (inclusive), b is end (exclusive), c is indices to skip for each iteration\
