@@ -13,5 +13,9 @@ Instance variables default to 0, false, or null (local won't default)\
 Static methods can't use nonstatic methods/variables\
 ##### Generics
 <T extends Superclass> will allow ArrayList<Superclass> to accept Array lists with subclass (or ArrayList<? extends Superclass>\
+Declare Classname<E> to use generic class\
 ##### Useful Java Features
-Collections.sort(Collection<T>) will sort with compareTo() function implemented (T must implement Comparable)\
+Collections.sort(Collection<T>) will sort with compareTo() function implemented (T must implement Comparable<T>)\
+some_collection.sort(Comparator c) will sort according to compare(s1, s2) (c implements Comparator<Type to sort>)\
+##### Lambda
+`(s1, s2) -> expression` or `(s1, s2) -> { expression; return expression }`\ 
